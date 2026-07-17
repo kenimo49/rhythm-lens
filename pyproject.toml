@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rhythm-lens"
+version = "0.1.0"
+description = "Evidence-calibrated rhythm meter for Japanese prose: compares your Markdown against measured human/AI distributions (7 LLMs x 350 docs vs. 696 human articles)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "ken imoto" }]
+keywords = ["japanese", "nlp", "stylometry", "burstiness", "ai-text", "lint"]
+dependencies = ["mecab-python3>=1.0.0", "unidic-lite>=1.0.8"]
+
+[project.urls]
+Repository = "https://github.com/kenimo49/rhythm-lens"
+Paper = "https://doi.org/10.5281/zenodo.21413035"
+
+[project.scripts]
+rhythm-lens = "rhythm_lens.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+rhythm_lens = ["data/baseline.json"]

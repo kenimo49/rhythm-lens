@@ -1,8 +1,12 @@
-"""論文の実測分布 (baseline.json) に対するパーセンタイル照合。
+"""実測分布 (baseline*.json) に対するパーセンタイル照合。
 
-baseline.json は kenimo49/llm-text-fingerprints-ja の
-results/rhythm/rhythm_metrics.csv (人間696 + AI 350文書) から
-scripts/build_baseline.py で生成した凍結データ。
+- baseline.json (ja): kenimo49/llm-text-fingerprints-ja の
+  results/rhythm/rhythm_metrics.csv (人間696 + AI 350文書) から
+  scripts/build_baseline.py で生成した凍結データ。
+- baseline_en.json / baseline_pt.json: iris-lab exp029
+  (029-cross-lingual-rhythm) の results/rhythm_metrics_{en,pt}.csv
+  (EN: 人間853 [Dev.to] + AI 349 / PT: 人間403 [TabNews] + AI 348) から
+  scripts/build_baseline_latin.py で生成した凍結データ。
 """
 
 from __future__ import annotations
@@ -11,9 +15,19 @@ import json
 from bisect import bisect_left
 from importlib import resources
 
+_BASELINE_FILES = {
+    "ja": "data/baseline.json",
+    "en": "data/baseline_en.json",
+    "pt": "data/baseline_pt.json",
+}
 
-def load_baseline() -> dict:
-    with resources.files("rhythm_lens").joinpath("data/baseline.json").open(encoding="utf-8") as fh:
+
+def load_baseline(lang: str = "ja") -> dict:
+    try:
+        name = _BASELINE_FILES[lang]
+    except KeyError:
+        raise ValueError(f"unsupported lang: {lang!r} (expected 'ja', 'en' or 'pt')") from None
+    with resources.files("rhythm_lens").joinpath(name).open(encoding="utf-8") as fh:
         return json.load(fh)
 
 

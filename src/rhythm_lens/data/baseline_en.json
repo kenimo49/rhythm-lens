@@ -2,7 +2,7 @@
  "lang": "en",
  "source": "iris-lab exp029 (029-cross-lingual-rhythm) results/rhythm_metrics_en.csv",
  "doi": "10.5281/zenodo.21413035",
- "note": "Generated deterministically by scripts/build_baseline_latin.py from rhythm_metrics_en.csv (iris-lab exp029 cross-lingual rhythm study; measurement code = src/rhythm_lens/metrics_latin.py = exp029 scripts/rhythm_metrics_ml.py). Human corpus: Dev.to top articles 2019-01..2022-10 (pre-ChatGPT). AI corpus: 7 LLMs (claude-haiku-4-5 / claude-sonnet-5 / claude-opus-4-8 / gpt-3.5-turbo / gpt-4o / gpt-oss-20b / llama3.2-1b). DOI above is the JA rhythm paper establishing the method; EN baseline: exp029, paper in preparation.",
+ "note": "Generated deterministically by scripts/build_baseline_latin.py from rhythm_metrics_en.csv (iris-lab exp029 cross-lingual rhythm study; measurement code = src/rhythm_lens/metrics_latin.py = exp029 scripts/rhythm_metrics_ml.py). Human corpus: Dev.to top articles 2019-01..2022-10 (pre-ChatGPT). AI corpus: 7 LLMs (claude-haiku-4-5 / claude-sonnet-5 / claude-opus-4-8 / gpt-3.5-turbo / gpt-4o / gpt-oss-20b / llama3.2-1b). DOI above is the JA rhythm paper establishing the method; EN baseline paper: Rhythmic Monotonization in LLM-Generated Text Is Cross-Lingual, DOI 10.5281/zenodo.21424903.",
  "n_human_docs": 853,
  "n_ai_docs": 349,
  "core_metrics": [

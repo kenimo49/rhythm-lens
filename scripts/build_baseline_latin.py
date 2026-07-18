@@ -113,7 +113,7 @@ def main() -> int:
             "src/rhythm_lens/metrics_latin.py = exp029 scripts/rhythm_metrics_ml.py). "
             f"Human corpus: {SOURCES[lang]['human_corpus']}. AI corpus: {SOURCES[lang]['ai_corpus']}. "
             "DOI above is the JA rhythm paper establishing the method; "
-            f"{lang.upper()} baseline: exp029, paper in preparation."
+            f"{lang.upper()} baseline paper: Rhythmic Monotonization in LLM-Generated Text Is Cross-Lingual, DOI 10.5281/zenodo.21424903."
         ),
         "n_human_docs": sum(1 for r in rows if r["group"] == "human"),
         "n_ai_docs": sum(1 for r in rows if r["group"] == "ai"),

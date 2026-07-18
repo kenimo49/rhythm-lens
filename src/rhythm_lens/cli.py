@@ -127,7 +127,7 @@ def evidence_line(baseline: dict, lang: str) -> str:
     )
     if lang == "ja":
         return base + ")"
-    return base + f"; {lang.upper()} baseline: exp029, paper in preparation)"
+    return base + f"; {lang.upper()} baseline: Imoto 2026, DOI 10.5281/zenodo.21424903)"
 
 
 def render_report(path: str, metrics: dict, rows: list, baseline: dict, show_all: bool,

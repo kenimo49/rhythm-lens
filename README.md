@@ -2,6 +2,8 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21413035.svg)](https://doi.org/10.5281/zenodo.21413035)
 
+![原稿用紙の束の横で振れるメトロノームと、原稿から立ち上る音の波形のイラスト](docs/hero.jpg)
+
 Markdownの「リズム」（文長の揺れ・段落構造・burstiness）を計測し、**実測分布**と照合するCLIです。あなたの文章が人間分布のどこに位置するかをパーセンタイルで示し、AI方向の単調化を検出します。日本語（7 LLM×350文書 vs 人間696記事）に加え、v0.2.0から英語・ポルトガル語（各7 LLM×約350文書 vs 人間853/403記事）に対応しました。
 
 *Evidence-calibrated rhythm meter for Japanese, English, and Portuguese prose. Measures interpretable rhythm metrics and locates your document on measured human/AI distributions from the paper "Lexical and Rhythmic Fingerprints of Japanese LLM-Generated Text" (DOI: [10.5281/zenodo.21413035](https://doi.org/10.5281/zenodo.21413035)) and its cross-lingual follow-up "Rhythmic Monotonization in LLM-Generated Text Is Cross-Lingual" (DOI: [10.5281/zenodo.21424903](https://doi.org/10.5281/zenodo.21424903)). Not an AI detector — a writing feedback instrument.*
